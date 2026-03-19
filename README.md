@@ -1,8 +1,8 @@
-# Entertainment Scout 🎬
+# Entertainment Scout
 
 **Cross-platform AI streaming recommendation chatbot built with RAG architecture**
 
-🚀 **[Live Demo](https://entertainment-scout-rag-chatbot.streamlit.app/)** | Built with Pinecone · Sentence Transformers · HuggingFace · Streamlit
+**[Live Demo](https://entertainment-scout-rag-chatbot.streamlit.app/)** | Built with Pinecone · Sentence Transformers · HuggingFace · Streamlit
 
 ---
 
@@ -59,9 +59,9 @@ Each title is repeated 3x during indexing to improve embedding signal — this i
 
 | Query Type                           | Threshold | Pass Rate        | Notes                    |
 |--------------------------------------|-----------|------------------|--------------------------|
-| Title-based ("like Game of Thrones") | 0.45      | ✅ 0.54+ scores   | Reliable                 |
-| Genre-based ("sci-fi show")          | 0.45      | ❌ 50% pass rate  | Threshold too aggressive  |
-| Genre-based ("sci-fi show")          | 0.30      | ✅ 75% pass rate  | Improved recall           |
+| Title-based ("like Game of Thrones") | 0.45      | 0.54+ scores (pass)  | Reliable                 |
+| Genre-based ("sci-fi show")          | 0.45      | 50% pass rate (fail) | Threshold too aggressive  |
+| Genre-based ("sci-fi show")          | 0.30      | 75% pass rate (pass) | Improved recall           |
 
 ### Key Finding
 
